@@ -19,3 +19,11 @@
 .countdown-controls button{border:0;background:#d7efe2;color:#17483b;border-radius:50%;width:32px;height:32px;font-size:24px;line-height:1}
 .countdown-controls small{font-size:11px;font-weight:800;color:#638b78;letter-spacing:1px}
 .exchange-rates{display:flex;flex-direction:column;gap:4px;margin-top:6px;font-size:11px;color:#d2e8dc}
+
+
+.ticket-form input[type="date"],.ticket-form input[type="time"]{display:block;min-height:48px;min-width:0;width:100%;max-width:100%;font-size:15px;box-sizing:border-box;color-scheme:light}
+.ticket-form .ticket-form-actions{display:flex;gap:10px;align-items:stretch}
+.ticket-form .ticket-form-actions .save{flex:1}
+.ticket-cancel,.ticket-edit{border:1px solid #dce8e1;background:#f2f8f4;color:#28775e;border-radius:11px;padding:10px 13px;font-weight:700}
+.ticket-actions{display:flex;gap:8px;flex-shrink:0}
+.ticket-edit{width:38px;height:38px;padding:0;display:grid;place-items:center}
