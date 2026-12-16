@@ -41,3 +41,12 @@
 .live-rate strong{font-size:17px;color:#28775e;white-space:nowrap}
 .rates-error{margin-top:12px;padding:12px;background:#fff3ed;color:#a54b37;border-radius:12px;font-size:12px}
 .rates-footnote{margin:14px 2px 22px}
+
+
+/* Mobile Safari: prevent input zoom and keep the expense sheet within the visible viewport */
+.sheet{width:100%;max-width:540px;max-height: min(90dvh, 760px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;box-sizing:border-box}
+.sheet input,.sheet select,.sheet textarea{font-size:16px!important;line-height:1.3;min-width:0;max-width:100%;box-sizing:border-box}
+.sheet .formrow{grid-template-columns:minmax(0,1fr) 110px;gap:8px}
+.sheet label{min-width:0}
+.overlay{padding-top:env(safe-area-inset-top);align-items:flex-end}
+@media(max-width:600px){.sheet{width:100%;max-height:88dvh;padding-left:20px;padding-right:20px;border-radius:22px 22px 0 0}.sheethead h2{font-size:24px}}
