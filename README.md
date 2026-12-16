@@ -1,0 +1,2 @@
+# Vacaciones 2027
+Primera vista visual móvil para Sebas y Nico. La vista previa permite navegar y probar el formulario y el balance en memoria. Todavía no persiste ni sincroniza datos; integrar Supabase Auth, PostgreSQL, RLS y cotizaciones automáticas antes de usar con gastos reales.
