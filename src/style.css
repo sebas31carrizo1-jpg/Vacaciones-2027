@@ -27,3 +27,17 @@
 .ticket-cancel,.ticket-edit{border:1px solid #dce8e1;background:#f2f8f4;color:#28775e;border-radius:11px;padding:10px 13px;font-weight:700}
 .ticket-actions{display:flex;gap:8px;flex-shrink:0}
 .ticket-edit{width:38px;height:38px;padding:0;display:grid;place-items:center}
+
+
+.rates-heading{display:flex;flex-direction:column;gap:4px;margin:22px 0 12px}
+.rates-heading b{font-size:16px;color:#183d35}
+.rates-heading small,.rates-footnote{font-size:12px;color:#82958b;line-height:1.5}
+.live-rates{display:flex;flex-direction:column;gap:10px}
+.live-rate{display:flex;align-items:center;gap:13px;padding:17px 15px;background:#fff;border:1px solid #e4ece7;border-radius:17px;min-width:0}
+.live-rate>span{font-size:26px;flex-shrink:0}
+.live-rate>div{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.live-rate b{font-size:14px;color:#1c352e}
+.live-rate small{font-size:11px;color:#8a9b92}
+.live-rate strong{font-size:17px;color:#28775e;white-space:nowrap}
+.rates-error{margin-top:12px;padding:12px;background:#fff3ed;color:#a54b37;border-radius:12px;font-size:12px}
+.rates-footnote{margin:14px 2px 22px}
