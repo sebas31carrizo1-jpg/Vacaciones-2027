@@ -56,3 +56,8 @@
 .welcome-greeting small{font-size:9px;letter-spacing:1.3px;font-weight:800;color:#6b9483}
 .welcome-greeting h2{font:800 22px Manrope;color:#183d35;margin:4px 0 2px}
 .welcome-greeting p{font-size:12px;color:#87948e;margin:0}
+
+
+.countdown-expired{background:#fff0ed!important;border-color:#f0b8ae!important;color:#923f35!important}
+.countdown-expired .countdown-copy>span,.countdown-expired .countdown-copy>b,.countdown-expired .countdown-copy>small,.countdown-expired .countdown-units strong,.countdown-expired .countdown-units small,.countdown-expired>p{color:#a4473d!important}
+.countdown-expired .countdown-controls button{background:#f6d5cf!important;color:#9d4035!important}
