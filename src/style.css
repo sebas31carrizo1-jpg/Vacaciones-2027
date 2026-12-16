@@ -50,3 +50,9 @@
 .sheet label{min-width:0}
 .overlay{padding-top:env(safe-area-inset-top);align-items:flex-end}
 @media(max-width:600px){.sheet{width:100%;max-height:88dvh;padding-left:20px;padding-right:20px;border-radius:22px 22px 0 0}.sheethead h2{font-size:24px}}
+
+
+.welcome-greeting{margin:0 0 14px;padding:3px 1px 0}
+.welcome-greeting small{font-size:9px;letter-spacing:1.3px;font-weight:800;color:#6b9483}
+.welcome-greeting h2{font:800 22px Manrope;color:#183d35;margin:4px 0 2px}
+.welcome-greeting p{font-size:12px;color:#87948e;margin:0}
