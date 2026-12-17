@@ -61,3 +61,5 @@
 .countdown-expired{background:#fff0ed!important;border-color:#f0b8ae!important;color:#923f35!important}
 .countdown-expired .countdown-copy>span,.countdown-expired .countdown-copy>b,.countdown-expired .countdown-copy>small,.countdown-expired .countdown-units strong,.countdown-expired .countdown-units small,.countdown-expired>p{color:#a4473d!important}
 .countdown-expired .countdown-controls button{background:#f6d5cf!important;color:#9d4035!important}
+
+.push-settings{margin:18px 0;padding:16px;border:1px solid var(--line,#e5e7eb);border-radius:16px;display:grid;gap:10px}.push-settings p{margin:0;color:var(--muted,#64748b);font-size:13px;line-height:1.45}.push-settings small{font-size:12px;line-height:1.4;color:var(--muted,#64748b)}.push-settings .save{width:100%;justify-content:center}
